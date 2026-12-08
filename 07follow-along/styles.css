@@ -58,7 +58,8 @@ header p {
 /* large screen nav */
 @media only screen and (min-width: 601px) {
     nav {
-        border-top: solid 1px #E0E6E6;
+    border-top: solid 1px #E0E6E6;
+    
     }
     nav ul {
         margin: 0;
@@ -85,7 +86,7 @@ header p {
         color: #000;
     }
 }
-
+/* end of large screen nav */
 /* main stuff here */
 main {
     padding: 1rem 2vw;
@@ -130,39 +131,6 @@ main a {
     width: 98%;
     height: auto;
 }
-
-
-/* large screen nav end */
-nav {
-    border-top: solid 1px #E0E6E6;
-    
-}
-nav ul {
-    margin: 0;
-    padding: 0 2vw;
-    list-style-type: none;
-    display: flex;
-}
-nav a {
-    display: block;
-    padding: 1.2rem 1rem .3rem 1rem;
-    font-size: 1rem;
-    text-decoration: none;
-    color: #8C501B;
-    font-weight: 600;
-    text-transform: uppercase;
-    text-align: center;
-    border-bottom: solid 2px #fff;
-}
-
-nav .active a {
-    border-bottom: solid 2px #8b5022;
-}
-nav a:hover {
-    color: #000;
-}
-
-
 /* main stuff here */
 main {
     padding: 1rem 2vw;
