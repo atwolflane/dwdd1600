@@ -30,7 +30,111 @@ header p {
     letter-spacing: 2px;
 }
 
-/* navigation stuff here */
+/* small screen nav */
+@media only screen and (max-width: 600px) {
+    nav ul {
+        margin: 0;
+        padding: 0;
+    }
+
+    nav a {
+        display: block;
+        text-align: center;
+        padding:.8rem;
+        color: #8C501B;
+        text-decoration: none;
+        border-bottom: solid 1px #eee;
+        font-weight: 700;
+        text-transform: uppercase;
+    }
+
+    nav .active a {
+        background-color: #8C501B;
+        color: white;
+    }
+}
+/* small screen nav end */
+/* large screen nav */
+@media only screen and (min-width: 601px) {
+    nav {
+    border-top: solid 1px #E0E6E6;
+    
+    }
+    nav ul {
+        margin: 0;
+        padding: 0 2vw;
+        list-style-type: none;
+        display: flex;
+    }
+    nav a {
+        display: block;
+        padding: 1.2rem 1rem .3rem 1rem;
+        font-size: 1rem;
+        text-decoration: none;
+        color: #8C501B;
+        font-weight: 600;
+        text-transform: uppercase;
+        text-align: center;
+        border-bottom: solid 2px #fff;
+    }
+
+    nav .active a {
+        border-bottom: solid 2px #8b5022;
+        color: white;
+        background-image: linear-gradient(to bottom, #8b5022, #663b19);
+    }
+    nav a:hover {
+        color: #000;
+    }
+}
+
+/* main stuff here */
+main {
+    padding: 1rem 2vw;
+}
+
+main h1 {
+    color: #8b5022;
+    font-size: 2.5rem;
+    margin: .5rem 0 .8rem 0;
+    font-weight: 200;
+}
+main h2 {
+    color: #8b5022;
+    margin-bottom: .2rem;
+}
+main p {
+    color: #333;
+    margin: 0 0 .8rem 0;
+    line-height: 150%;
+    font-size: 1.2rem;
+}
+main a {
+    color: #9c3335;
+}
+
+.angeloGallery {
+    display: flex;
+    flex-wrap: wrap;
+} 
+.angeloGallery section {
+    flex-basis: 50%;
+    margin: 1rem 0;
+    
+}
+.angeloGallery span {
+    display: block;
+    text-align: center; 
+    font-weight: 700;
+    color: #895772;
+}
+.angeloGallery img {
+    width: 98%;
+    height: auto;
+}
+
+
+/* large screen nav end */
 nav {
     border-top: solid 1px #E0E6E6;
     
@@ -85,6 +189,10 @@ main p {
 main a {
     color: #9c3335;
 }
+.hero {
+    width: 100%;
+    height: auto;
+}
 
 .angeloGallery {
     display: flex;
@@ -120,4 +228,9 @@ footer {
 }
 footer a {
     color: #8b5022;
+}
+
+header, nav, main, footer {
+    max-width: 64rem;
+    margin: 0 auto;
 }
