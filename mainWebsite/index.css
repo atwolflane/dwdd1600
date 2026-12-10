@@ -2,6 +2,11 @@
     box-sizing: border-box;
 }
 
+main,
+footer {
+    padding: 16px
+}
+
 body {
     margin: 0;
     padding: 0;
@@ -13,16 +18,16 @@ body {
 
 /* Logo and graphic and title alignment */
 header {
-   position: relative;
-   display: flex;
-   flex-direction: column;
-   justify-content: space-between;
-   width: 100%;
-   min-height: 12.5rem;
-   height: auto;
-   padding: 0.75rem 1rem;
-   box-sizing: border-box;
-   overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 12.5rem;
+    height: auto;
+    padding: 0.75rem 1rem;
+    box-sizing: border-box;
+    overflow: hidden;
 }
 
 .mainTitle {
@@ -32,7 +37,7 @@ header {
     align-items: flex-start;
     width: auto;
     font-size: 1.5rem;
-    font-weight: 700; 
+    font-weight: 700;
     color: #FFF;
     text-shadow: 0 2px 4px rgba(0, 0, 0, 0.9);
     -webkit-text-stroke: 1px #222222;
@@ -45,7 +50,7 @@ header {
     align-items: center;
     text-align: center;
     width: 100%;
-    margin-top:.5rem;
+    margin-top: .5rem;
     padding: .4rem .75rem;
     border-radius: .25rem;
     box-sizing: border-box;
@@ -56,7 +61,7 @@ header {
     color: #F7F9EB;
     text-align: center;
     margin: 0;
-    text-shadow: 0 .063rem .188rem rgba(0,0,0,.95);
+    text-shadow: 0 .063rem .188rem rgba(0, 0, 0, .95);
     overflow-wrap: break-word;
 }
 
@@ -91,6 +96,7 @@ header {
     height: auto;
     object-fit: contain;
 }
+
 /* end Logo and graphic and title alignment */
 
 /* color theme */
@@ -121,40 +127,40 @@ body.golden-empire .Buttons a:hover {
 
 @media only screen and (min-width: 761px) {
     nav {
-    background-color: #441D62;
-    padding: 0;
-    width: 100%;
-   }
-   
-   .Buttons {
-       list-style-type: none;
-       padding: 0;
-       margin: 0;
-       display: flex;
-       align-items: stretch;
-       width: 100%;
-   }
-   
-   .Buttons li {
-       flex: 1;
-       display: flex;
-   }
-   
-   .Buttons a:hover {
-       background-color: #58277d;
-   }
+        background-color: #441D62;
+        padding: 0;
+        width: 100%;
+    }
 
-   .Buttons li a {
-      flex: 1;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      color: #F7F9EB;
-      padding: 1.5rem 1rem 1.5rem 1rem;
-      text-decoration: none;
-      box-sizing: border-box;
-   }
+    .Buttons {
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        align-items: stretch;
+        width: 100%;
+    }
+
+    .Buttons li {
+        flex: 1;
+        display: flex;
+    }
+
+    .Buttons a:hover {
+        background-color: #58277d;
+    }
+
+    .Buttons li a {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: #F7F9EB;
+        padding: 1.5rem 1rem 1.5rem 1rem;
+        text-decoration: none;
+        box-sizing: border-box;
+    }
 }
 
 /* Nav buttons end */
