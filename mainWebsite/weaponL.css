@@ -7,6 +7,10 @@ body {
     font-style: normal;
 }
 
+main, footer {
+   padding: 5px;
+}
+
 /* Logo and graphic and title alignment */
 .mainTitle {
     display: flex;
@@ -191,3 +195,54 @@ nav {
 }
 
 /* Nav buttons end */
+
+/* main toggle */
+.toggleContainer {
+   display: flex;
+   gap: 0.625rem;
+}
+
+.switch {
+   position: relative;
+   display: inline-block;
+   width: 3.125rem;
+   height: 1.625rem;
+}
+
+.switch input {
+   opacity: 0;
+   width: 0;
+   height: 0;
+}
+
+.slider {
+   position: absolute;
+   cursor: pointer;
+   top: 0;
+   bottom: 0;
+   left: 0;
+   right: 0;
+   background-color: #ccc;
+   transition: .3s;
+   border-radius: 1.625rem;
+}
+
+.slider:before {
+   position: absolute;
+   content: "";
+   height: 1.125rem;
+   width: 1.125rem;
+   left: .25rem;
+   bottom: .25rem;
+   background-color: white;
+   transition: .3s;
+   border-radius: 50%;
+}
+
+input:checked + .slider:before {
+   transform: translateX(1.5rem);
+}
+.weapon-info {
+   font-weight: bold;
+   font-size: 20px;
+}

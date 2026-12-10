@@ -58,7 +58,7 @@ header p {
 /* large screen nav */
 @media only screen and (min-width: 601px) {
     nav {
-    border-top: solid 1px #E0E6E6;
+      border-top: solid 1px #E0E6E6;
     
     }
     nav ul {
@@ -178,6 +178,10 @@ main a {
 .angeloGallery img {
     width: 98%;
     height: auto;
+   border-radius: 5px;
+}
+.angeloGallery img:hover {
+   box-shadow: 0px 0px 10px rgba(0,0,0,0.5);
 }
 
 

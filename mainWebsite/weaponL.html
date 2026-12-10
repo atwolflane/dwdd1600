@@ -11,6 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="weaponL.css">
     <script src="index.js" defer></script>
+    <script src="weaponL.js"></script>
     <title>The Grave/Digger LoreBook</title>
 </head>
 
@@ -46,9 +47,68 @@
         </ul>
     </nav>
     <main>
-        <h2>Weapon Lore</h2>
+       <div class="toggleContainer">
+          <span class="Ltxt">Primaries</span>
+          <label class="switch">
+             <input type="checkbox" id="weaponToggle" onchange="toggleTypeW()">
+             <span class="slider"></span>
+          </label>
+          <span class="Ltxt">Secondaries</span>
+       </div>
+       
         <!-- Weapon selection DD -->
-         <label for="weaponSelection"> </label>
+       <div id="primaryW">
+           <label for="primarySelection"> Choose Weapon </label>
+           <select id="primarySelection" onchange="showWeapon(this.value)">
+              <option value="w1"> "Prince" Long Rifle </option>
+              <option value="w2"> "Adjudicator" Repeating Rifle </option>
+              <option value="w3"> "Kingslayer" Percussion Revolver </option>
+              <option value="w4"> "Okhotnik" Hunting Crossbow </option>
+              <option value="w5"> "Whisper" Silenced Rifle </option>
+              <option value="w6"> "Crestfall" Lever Rifle </option>
+              <option value="w7"> "Jesse" Combat Rifle </option>
+              <option value="w8"> "Equine" Riding Shotgun </option>
+              <option value="w9"> "Volk" Scoped Rifle </option>
+              <option value="w10"> "Judgement" Breech Rifle </option>
+              <option value="w11"> "Hellion" Automatic Shotgun </option>
+              <option value="w12"> "Contract" Service Rifle(UR) </option>
+          </select>
+       </div>
+        <div id="secondaryW" style="display: none;">
+           <label for="secondarySelection"> Choose Weapon </label>
+           <select id="secondarySelection" onchange="showWeapon(this.value)">
+              <option value="w1"> "Grace" Service Revolver </option>
+              <option value="w2"> "Hope" Automatic Pistol </option>
+              <option value="w3"> "Honour" Duty Pistol </option>
+              <option value="w4"> "Talon" Army Revolver </option>
+              <option value="w5"> Calvary Sword </option>
+              <option value="w6"> "Negotiator" Pocket Shotgun </option>
+              <option value="w7"> "Knell" Silenced Revolver </option>
+              <option value="w8"> "Union" Military Pistol </option>
+              <option value="w9"> "Auclair" Lever Pistol </option>
+          </select>
+       </div>
+
+       <div id="pA" class="P1">
+          <h2>"Prince" Long Rifle</h2>
+          <blockquote>
+             <p class="weapon-info">“Named so after its involvement in the assassination of a Nation Prince. For some – a symbol of defiance against the Nation; For others – a call of duty and sacrifice for one’s Nation.”
+   An unremarkable yet effective rifle, the ‘M1886’ has served faithfully as the standard issue infantry rifle for both the Nation and Empire for years, boasting a unique smokeless cartridge and a seven-round internal tube magazine that puts it above the capacities of most other rifles. The ergonomics may leave a lot to be desired, but many look towards the ‘M1886’ as the gold standard for any rifle, and it looks to remain a staple of the war for years to come.
+   
+   Yet, it is perhaps better known as the ‘Prince’ - being used in the assassination of Prince Leido of the Royal Throne, thus causing the first set of bombs to be dropped on Golden Empire territory. Though the war was already well underway between the two vitriolic factions, it was his death that sent the world below the Surface, rendering it into the barren wasteland it is today.
+   
+   The ‘Prince’ demonstrated its reliability and accuracy then, as it will for the remainder of the war; and perhaps even longer still.</p>
+         </blockquote>
+       </div>
+       <div id="sA" class="S1" style="display: none;">
+          <h2>"Grace" Service Revolver</h2>
+            <blockquote>
+             <p class="weapon-info">“Named so as a recognition of the weapon’s reliability and design.”
+   The Empire's third accepted service pistol design originally known as the Model 3 - the 'Grace' is somewhat of an antiquated design that nonetheless proves reliable in all manner of contexts, from a self-defense implement to a backup for a more conventional primary weapon.
+   
+   The Empire did not initially commission the design created independently by the Solace Coalition, the Empire first discovered the design in the defense of a Solace milling factory from an unsanctioned Nation attack - and following the discreet seizure and inspection of one of these revolvers by an Imperial Officer, the design was quickly adopted and made a staple of Imperial arsenals.</p>
+            </blockquote>
+       </div>
     </main>
     <footer>
         <p>&copy; 2026 &bull; at_wolflane</p>
