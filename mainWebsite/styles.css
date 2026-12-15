@@ -6,6 +6,12 @@ main,
 footer {
     padding: 16px
 }
+main {
+    color:#E4E4E7;
+}
+footer {
+    color: #9CA3AF;
+}
 
 body {
     margin: 0;
@@ -14,6 +20,7 @@ body {
     font-family: "Amatic SC", sans-serif;
     font-weight: 700;
     font-style: normal;
+    background-color: #141417;
 }
 
 /* Logo and graphic and title alignment */
@@ -168,3 +175,4 @@ body.golden-empire .Buttons a:hover {
 }
 
 /* Nav buttons end */
+
