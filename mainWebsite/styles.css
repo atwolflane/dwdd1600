@@ -161,6 +161,10 @@ body.golden-empire .Buttons a:hover {
         text-decoration: none;
         box-sizing: border-box;
     }
+
+    .active {
+        box-shadow: 2px -2px 8px 4px rgb(247, 249, 235);
+    }
 }
 
 /* Nav buttons end */
