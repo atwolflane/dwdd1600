@@ -120,20 +120,3 @@ optiion:hover {
    color: #fff;
 }
 
-#toggleSizeBtn {
-   position: absolute;
-   top: 8px;
-   right: 8px;
-   background: transparent;
-   border: none;
-   cursor: pointer;
-   font-size: 12px;
-   padding: 4px 6px;
-   color: #333;
-   z-index: 2;
-}
-
-#toggleSizeBtn:hover {
-   background: rgba(0, 0, 0, 0.1);
-   border-radius: 4px;
-}
