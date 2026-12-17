@@ -8,6 +8,7 @@
     <meta name="author" content="at wolflane">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="weaponL.css">
     <link rel="stylesheet" href="styles.css">
@@ -25,7 +26,7 @@
             </div>
             <div class="Logo">
                 <a href="index.html">
-                    <img src="GdLogo.jpg" alt="Grave/Digger logo">
+                    <img src="GdLogo.jpg" alt="Grave/Digger logo" width="101" height="100">
                 </a>
             </div>
             <div class="Graphic">
@@ -34,6 +35,9 @@
         </div>
     </header>
     <nav>
+       <input type="checkbox" id="nav-toggle" class="nav-toggle">
+       <label for="nav-toggle" class="nav-bar" aria-label="Toggle navigation menu">Dropdown</label>
+       
         <ul class="Buttons">
             <li><a href="weaponL.html" class="active">Weapon Lore</a></li>
             <li><a href="#">Weapon Skins</a></li>
@@ -44,7 +48,7 @@
             <li><a href="#">Ranks and Miscellaneous</a></li>
             <!--The hope easter egg has to much information behind it that I feel it should have it's own page.-->
             <li><a href="HopeEgg.html" class="HopeBtn" target="_blank">Hope Easter Egg</a></li>
-            <li><a href="contactPage.html" class="CSBtn">Contact Support</a></li>
+            <li><a href="contactPage.html">Contact Support</a></li>
         </ul>
     </nav>
     <main>
@@ -62,7 +66,7 @@
         <!-- Weapon selection DD -->
         <div id="primaryW">
             <label for="primarySelection"> Choose Weapon </label>
-            <select id="primarySelection" onchange="showWeapon(this.value)">
+            <select id="primarySelection" onchange="showWeapon(this.value)" size="12">
                 <option value="w1"> "Prince" Long Rifle </option>
                 <option value="w2"> "Adjudicator" Repeating Rifle </option>
                 <option value="w3"> "Kingslayer" Percussion Revolver </option>
@@ -76,10 +80,11 @@
                 <option value="w11"> "Hellion" Automatic Shotgun </option>
                 <option value="w12"> "Contract" Service Rifle(UR) </option>
             </select>
+           <button type="button" id="toggleSizeBtn" aria-label="Toggle list size"> ^ </button>
         </div>
         <div id="secondaryW" style="display: none;">
             <label for="secondarySelection"> Choose Weapon </label>
-            <select id="secondarySelection" onchange="showWeapon(this.value)">
+            <select id="secondarySelection" onchange="showWeapon(this.value)" size="12">
                 <option value="w1"> "Grace" Service Revolver </option>
                 <option value="w2"> "Hope" Automatic Pistol </option>
                 <option value="w3"> "Honour" Duty Pistol </option>
@@ -90,6 +95,7 @@
                 <option value="w8"> "Union" Military Pistol </option>
                 <option value="w9"> "Auclair" Lever Pistol </option>
             </select>
+           <button type="button" id="toggleSizeBtn" aria-label="Toggle list size"> ^ </button>
         </div>
 
         <div id="pA" class="P1">

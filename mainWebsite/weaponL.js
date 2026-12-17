@@ -269,3 +269,14 @@ Lives are not just a resource you can use to ‘win’ the war faster, maybe som
 
     console.log(`updating ${sName} slot with weapon ID: ${wId}`);
 }
+
+
+
+const selectElP = document.getElementById("primarySelection");
+const selectElS = document.getElementById("secondarySelection");
+const toggleBtn = document.getElementById("toggleSizeBtn");
+const  expandedSize = '4';
+
+toggleBtn.addEventListener('click', () => {
+   if (selectElP.hasAttribute('size')) {
+}

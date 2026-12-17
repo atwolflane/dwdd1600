@@ -1,6 +1,11 @@
 * {
     box-sizing: border-box;
 }
+nav,
+.nav-bar,
+.Buttons {
+    background-color: #441D62;
+}
 
 main,
 footer {
@@ -11,6 +16,7 @@ main {
 }
 footer {
     color: #9CA3AF;
+    text-align: center;
 }
 
 body {
@@ -22,6 +28,8 @@ body {
     font-style: normal;
     background-color: #141417;
 }
+
+
 
 /* Logo and graphic and title alignment */
 header {
@@ -107,34 +115,101 @@ header {
 /* end Logo and graphic and title alignment */
 
 /* color theme */
-body.royal-nation nav {
+body.royal-nation nav,
+body.royal-nation .nav-bar,
+body.royal-nation .Buttons {
     background-color: #441D62;
 }
 
-body.royal-nation .Buttons a:hover {
+body.royal-nation .Buttons li a:hover {
     background-color: #B38518;
 }
 
-body.golden-empire nav {
+body.golden-empire nav,
+body.golden-empire .nav-bar,
+body.golden-empire .Buttons {
     background-color: #B38518;
 }
 
-body.golden-empire .Buttons a:hover {
+body.golden-empire .Buttons li a:hover {
     background-color: #58277d;
 }
 
 /*color theme end*/
 
 /* Nav Buttons Start */
-@media only screen and (max-width: 760px) {
-    nav {
-        display: none;
+@media only screen and (max-width: 760.999px) {
+   .nav-toggle {
+      display: none;
+   }
+   
+   nav {
+      width: 100%;
+      position: relative;
+   }
+   .nav-bar {
+      display: block;
+      width: 100%;
+      height: 2.5rem;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+   }
+   
+   .Buttons {
+      margin: 0;
+      padding: 0;
+      display: none;
+      flex-direction: column;
+      list-style-type: none;
+      width: 100%;
+      position: absolute;
+      z-index: 1000;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+   }
+   .nav-toggle:checked ~ .Buttons {
+      display: flex;
+   }
+   .Buttons li {
+      width: 100%;
+      border-top: 1px solid;
+   }
+   .Buttons li a {
+      display: block;
+      width: 100%;
+      padding: 1rem;
+      color: #F7F9EB;
+      text-decoration: none;
+      text-align: center;
+      box-sizing: border-box;
+   }
+   .Buttons li a:hover {
+      background-color: #58277d;
+   }
+   #imgHigh {
+        box-shadow: 2px -2px 8px 4px rgb(247, 249, 235);
     }
+   .active {
+      border-right: 8px solid black;
+   }
+   label.nav-bar {
+      text-align: center;
+      justify-content: center;
+      color: #F7F9EB;
+      font-weight: 700;
+      font-size: 30px;
+   }
 }
 
-@media only screen and (min-width: 761px) {
-    nav {
-        background-color: #441D62;
+
+
+
+
+@media only screen and (min-width: 761.000px) {
+   .nav-bar, .nav-toggle {
+      display: none;
+   }
+   
+   nav {
         padding: 0;
         width: 100%;
     }
@@ -151,10 +226,6 @@ body.golden-empire .Buttons a:hover {
     .Buttons li {
         flex: 1;
         display: flex;
-    }
-
-    .Buttons a:hover {
-        background-color: #58277d;
     }
 
     .Buttons li a {

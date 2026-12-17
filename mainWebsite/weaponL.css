@@ -54,3 +54,86 @@ select, option {
     background-color: #1E1E24;
     color: #E4E4E7;
 }
+/* end main toggle */
+
+
+/* dropdown styling */
+
+select, option {
+   appearance: none;
+   display: block;
+   border: none;
+   background: transparent;
+   overflow: hidden;
+   width: 100%;
+   cursor: pointer;
+   padding: 8px 12px;
+}
+
+option:hover {
+   background: rgba(0, 0, 0, 0.5);
+}
+
+option:checked, option:focus, select:checked {
+   background: #000;
+   color: #fff;
+}
+
+/* retract styling */
+
+.primaryW, .secondaryW {
+   position: relative;
+   width: 100%;
+}
+
+select {
+   appearance: none;
+   display: block;
+   width: 100%;
+   border: 1px solid #ccc;
+   border-radius: 4px;
+   background: transparent;
+   overflow-y: auto;
+   padding: 4px;
+   padding-right: 36px;
+   outline: none;
+}
+
+select:not([size]) {
+   padding: 8px 36px 8px 12px;
+   cursor: pointer;
+}
+
+option {
+   padding: 8px 12px;
+   margin-bottom: 8px;
+   cursor: pointer;
+   border-radius: 4px;
+}
+
+option:last-child {
+   margin-bottom: 0;
+}
+
+optiion:hover {
+   background: rgba(0, 0, 0, 0.5);
+   color: #fff;
+}
+
+#toggleSizeBtn {
+   position: absolute;
+   top: 8px;
+   right: 8px;
+   background: transparent;
+   border: none;
+   cursor: pointer;
+   font-size: 12px;
+   padding: 4px 6px;
+   color: #333;
+   z-index: 2;
+}
+
+#toggleSizeBtn:hover {
+   background: rgba(0, 0, 0, 0.1);
+   border-radius: 4px;
+}
